@@ -1,0 +1,34 @@
+# Файлы кэша Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файлы окружения Python
+.Python
+env/
+venv/
+ENV/
+
+# Файлы редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Файлы с секретами и настройками
+config.py
+.env
+secrets.json
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Файлы базы данных (если потом добавишь)
+*.db
+*.sqlite3

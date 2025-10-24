@@ -1,0 +1,11 @@
+[
+    {
+        "id": "001",
+        "name": "Стул офисный",
+        "category": "Стул",
+        "price": 1500.0,
+        "material": "Дерево",
+        "dimensions": "120х80х40 см",
+        "in_stock": true
+    }
+]
